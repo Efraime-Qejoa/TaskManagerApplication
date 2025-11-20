@@ -1,0 +1,17 @@
+C:\Repository\TaskManagement\TaskManagementRestAPI\TaskManagementAPI.Infrastructure\bin\Debug\net8.0\TaskManagementAPI.Infrastructure.deps.json
+C:\Repository\TaskManagement\TaskManagementRestAPI\TaskManagementAPI.Infrastructure\bin\Debug\net8.0\TaskManagementAPI.Infrastructure.runtimeconfig.json
+C:\Repository\TaskManagement\TaskManagementRestAPI\TaskManagementAPI.Infrastructure\bin\Debug\net8.0\TaskManagementAPI.Infrastructure.dll
+C:\Repository\TaskManagement\TaskManagementRestAPI\TaskManagementAPI.Infrastructure\bin\Debug\net8.0\TaskManagementAPI.Infrastructure.pdb
+C:\Repository\TaskManagement\TaskManagementRestAPI\TaskManagementAPI.Infrastructure\bin\Debug\net8.0\TaskManagementAPI.Core.dll
+C:\Repository\TaskManagement\TaskManagementRestAPI\TaskManagementAPI.Infrastructure\bin\Debug\net8.0\TaskManagementAPI.Core.pdb
+C:\Repository\TaskManagement\TaskManagementRestAPI\TaskManagementAPI.Infrastructure\obj\Debug\net8.0\TaskManagementAPI.Infrastructure.csproj.AssemblyReference.cache
+C:\Repository\TaskManagement\TaskManagementRestAPI\TaskManagementAPI.Infrastructure\obj\Debug\net8.0\TaskManagementAPI.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Repository\TaskManagement\TaskManagementRestAPI\TaskManagementAPI.Infrastructure\obj\Debug\net8.0\TaskManagementAPI.Infrastructure.AssemblyInfoInputs.cache
+C:\Repository\TaskManagement\TaskManagementRestAPI\TaskManagementAPI.Infrastructure\obj\Debug\net8.0\TaskManagementAPI.Infrastructure.AssemblyInfo.cs
+C:\Repository\TaskManagement\TaskManagementRestAPI\TaskManagementAPI.Infrastructure\obj\Debug\net8.0\TaskManagementAPI.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Repository\TaskManagement\TaskManagementRestAPI\TaskManagementAPI.Infrastructure\obj\Debug\net8.0\TaskMana.A9EE60C4.Up2Date
+C:\Repository\TaskManagement\TaskManagementRestAPI\TaskManagementAPI.Infrastructure\obj\Debug\net8.0\TaskManagementAPI.Infrastructure.dll
+C:\Repository\TaskManagement\TaskManagementRestAPI\TaskManagementAPI.Infrastructure\obj\Debug\net8.0\refint\TaskManagementAPI.Infrastructure.dll
+C:\Repository\TaskManagement\TaskManagementRestAPI\TaskManagementAPI.Infrastructure\obj\Debug\net8.0\TaskManagementAPI.Infrastructure.pdb
+C:\Repository\TaskManagement\TaskManagementRestAPI\TaskManagementAPI.Infrastructure\obj\Debug\net8.0\TaskManagementAPI.Infrastructure.genruntimeconfig.cache
+C:\Repository\TaskManagement\TaskManagementRestAPI\TaskManagementAPI.Infrastructure\obj\Debug\net8.0\ref\TaskManagementAPI.Infrastructure.dll
